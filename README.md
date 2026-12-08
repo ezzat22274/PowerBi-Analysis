@@ -6,6 +6,10 @@ An interactive Business Intelligence project focused on analyzing customer opini
 
 The project aims to transform raw social media data into meaningful insights that help understand customer behavior, evaluate airline reputation, and identify common customer complaints.
 
+📸 Dashboard Preview
+
+The dashboard provides an interactive overview of airline sentiment, tweet distribution, customer feedback, and engagement metrics.
+
 🎯 Business Objectives
 
 * Analyze customer sentiment (Positive, Negative, and Neutral).
